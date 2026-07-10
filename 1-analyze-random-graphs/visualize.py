@@ -1,8 +1,6 @@
 import os
 import networkx as nx
 import matplotlib.pyplot as plt
-import numpy as np
-from collections import defaultdict
 
 facebook_dir = './1-analyze-random-graphs/dataset/facebook'
 
